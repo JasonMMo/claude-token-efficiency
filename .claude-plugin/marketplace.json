@@ -1,0 +1,22 @@
+{
+  "name": "claude-token-efficiency",
+  "owner": {
+    "name": "JasonMMo",
+    "email": "aijasonmore@gmail.com"
+  },
+  "metadata": {
+    "description": "Token efficiency tools for Claude Code — setup automation, symbol-based navigation, and operational rules to reduce token usage by 60-98%.",
+    "version": "1.0.0",
+    "homepage": "https://github.com/JasonMMo/claude-token-efficiency"
+  },
+  "plugins": [
+    {
+      "name": "token-efficiency",
+      "description": "Token efficiency stack: setup skill (RTK, Context Mode, Token Savior, ccusage) + global operational rules.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/token-setup"],
+      "rules": ["./rules/token-efficiency.md"]
+    }
+  ]
+}
